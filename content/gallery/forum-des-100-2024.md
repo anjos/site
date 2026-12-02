@@ -4,6 +4,7 @@ date: 2024-10-31
 slug: "forum-des-100-2024"
 institution: "Le Temps, Lausanne"
 cover: "images/covers/forum-des-100-2024-stage.jpg"
+cover_alt: "The Forum des 100 stage in 2024, the giant screen announcing André Anjos's talk on democratising access to AI computing power"
 summary: "On stage and in the studio at the 20th Forum des 100, organised by Le Temps."
 ---
 

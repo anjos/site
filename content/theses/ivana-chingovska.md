@@ -7,6 +7,7 @@ university: "EPFL, Electrical Engineering (doctoral programme, with Idiap)"
 date: 2015-11-23
 slug: "ivana-chingovska"
 cover: "images/covers/ivana-chingovska.png"
+cover_alt: "Face presentation attacks (print, warped print, perforated print, video replay, 3-D mask) beside genuine face captures"
 summary: >-
   A face-recognition system can be fooled by a photo or video of its target. This
   doctoral thesis built defences against such spoofing and, just as importantly, a

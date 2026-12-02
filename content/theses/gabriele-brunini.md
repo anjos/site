@@ -6,6 +6,7 @@ university: "University of Zürich, Department of Informatics"
 date: 2023-07-16
 slug: "gabriele-brunini"
 cover: "images/covers/gabriele-brunini-lstm.png"
+cover_alt: "Diagram of an LSTM recurrent unit with its forget, input and output gates"
 summary: >-
   Sleep stages unfold over time, so a good scorer should use temporal context.
   This thesis studied stateful models for automatic sleep-phase analysis, and how

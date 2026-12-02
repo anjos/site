@@ -2,6 +2,7 @@
 title: "Ophthalmology — Uveitis"
 weight: 10
 cover: "images/covers/uveitis-fa-leakage.jpg"
+cover_alt: "Ultra-widefield fluorescein angiogram of anterior uveitis showing peripheral vascular leakage"
 summary: >-
   AI-assisted grading of intraocular inflammation in uveitis from retinal
   fluorescein angiography, developed with the Jules-Gonin Eye Hospital.

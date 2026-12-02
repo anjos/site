@@ -4,6 +4,7 @@ date: 2026-03-17
 slug: "who-ai4h-delft-2026"
 institution: "Digital Ethics Centre, TU Delft"
 cover: "images/covers/who-ai4h-delft-2026.jpg"
+cover_alt: "Group photo of the WHO Collaborating Consortium on AI for Health meeting in Delft, 2026"
 summary: "The pre-convening of the WHO Collaborating Consortium on AI for Health, at the Delft Digital Ethics Centre."
 ---
 

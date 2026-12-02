@@ -4,6 +4,7 @@ weight: 110
 archived: true
 period: "2001–2010"
 cover: "images/covers/hep-cern.svg"
+cover_alt: "Stylised particle collision: curved tracks radiating from an interaction point"
 summary: >-
   Earlier work at CERN's ATLAS experiment on real-time trigger and data-acquisition
   systems, and neural-network methods for particle recognition.

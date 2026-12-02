@@ -2,6 +2,7 @@
 title: "Angiology — Fibromuscular Dysplasia"
 weight: 45
 cover: "images/covers/fmd-string-of-beads.jpg"
+cover_alt: "Renal angiogram showing the 'string-of-beads' pattern of medial fibromuscular dysplasia"
 summary: >-
   Machine learning for the characterisation and diagnosis of fibromuscular
   dysplasia, in collaboration with CHUV's angiology department.

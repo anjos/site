@@ -6,6 +6,7 @@ university: "University of Zürich, Department of Informatics"
 date: 2025-05-29
 slug: "reto-odoni"
 cover: "images/covers/reto-odoni.png"
+cover_alt: "Scatter plot of SAM-Med3D Dice scores against organ size, by dataset and patient gender"
 summary: >-
   AI models that outline organs in medical scans can quietly work better for some
   patients than others. This thesis measured gender and organ-size bias in three

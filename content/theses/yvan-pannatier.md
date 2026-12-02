@@ -6,6 +6,7 @@ university: "University of Geneva, Faculty of Science (MSc Computer Science)"
 date: 2024-12-03
 slug: "yvan-pannatier"
 cover: "images/covers/yvan-pannatier.png"
+cover_alt: "3-D CT angiography rendering of the abdomen with the renal artery boxed in red"
 summary: >-
   Fibromuscular dysplasia is rare and easy to miss. This thesis explored neural
   networks that detect it in medical imaging while explaining their decisions, so a

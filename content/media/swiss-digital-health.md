@@ -3,6 +3,7 @@ title: "Swiss Digital Health article"
 date: 2021-06-29
 slug: "swiss-digital-health"
 cover: "images/covers/swiss-digital-health.png"
+cover_alt: "Swiss Digital Health logo: a stethoscope whose tube ends in a USB plug"
 summary: >-
   An article about the group's work on the Swiss Digital Health platform
   (in French).

@@ -4,6 +4,7 @@ weight: 100
 archived: true
 period: "2010–2018"
 cover: "images/covers/biometrics.jpg"
+cover_alt: "A woman's face overlaid with a white 3-D face-recognition mesh inside a detection frame"
 summary: >-
   Earlier work with the Idiap Biometrics group on robust recognition and
   presentation-attack detection that generalises to unseen attacks.

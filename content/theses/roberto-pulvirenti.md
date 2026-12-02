@@ -6,6 +6,7 @@ university: "Politecnico di Torino, MSc in Artificial Intelligence & Data Analyt
 date: 2025-04-01
 slug: "roberto-pulvirenti"
 cover: "images/covers/roberto-pulvirenti.png"
+cover_alt: "Fluorescein angiography image of the retinal vessels"
 summary: >-
   Fluorescein angiography reveals retinal disease but is far less annotated than
   ordinary fundus photography. This thesis tested whether AI "foundation models"

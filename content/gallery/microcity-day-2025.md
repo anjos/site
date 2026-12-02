@@ -4,6 +4,7 @@ date: 2025-03-19
 slug: "microcity-day-2025"
 institution: "Microcity, Neuchâtel"
 cover: "images/covers/microcity-day-2025.jpg"
+cover_alt: "Round table at MICROCITY Day 2025 on diagnostics and connected health, the speakers' portraits projected above them"
 cover_position: "center bottom"
 summary: "The \"Diagnostic et santé connectée\" round table at the third MICROCITY Day."
 ---

@@ -6,6 +6,7 @@ university: "UniDistance, Brig (Master in AI, jointly with Idiap)"
 date: 2023-06-18
 slug: "samuel-michel"
 cover: "images/covers/samuel-michel.png"
+cover_alt: "Map of EEG electrode positions on the scalp, coloured by which sleep datasets record each channel"
 summary: >-
   Scoring a night of sleep by hand is slow and two experts often disagree. This
   thesis studied automatic sleep-stage classification with a focus on holding up

@@ -4,6 +4,7 @@ date: 2008-09-10
 slug: "atlas-2008"
 institution: "CERN, Geneva"
 cover: "images/covers/andreanjos-at-atlas.jpg"
+cover_alt: "André Anjos in the ATLAS control room at CERN on 10 September 2008, the day of the LHC's first beam"
 summary: "In the ATLAS control room on the day of the first beam in the Large Hadron Collider."
 ---
 

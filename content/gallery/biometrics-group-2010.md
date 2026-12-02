@@ -4,6 +4,7 @@ date: 2010-08-19
 slug: "biometrics-group-2010"
 institution: "Idiap, Martigny"
 cover: "images/covers/biometrics-group-2010-1.jpg"
+cover_alt: "Eight members of the Idiap Biometrics Group standing under a glass roof, 2010"
 summary: "Group and working photographs of the Biometrics Group, taken a few months after joining Idiap."
 ---
 

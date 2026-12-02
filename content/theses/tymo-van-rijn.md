@@ -6,6 +6,7 @@ university: "Hogeschool Rotterdam"
 date: 2026-06-21
 slug: "tymo-van-rijn"
 cover: "images/covers/tymo-van-rijn.png"
+cover_alt: "Static versus dynamic grading: a single final fluorescein angiography frame against the whole sequence"
 summary: >-
   Fluorescein angiography films the eye for several minutes, yet the group's
   grading model was reading only the final photograph. This thesis taught it to

@@ -6,6 +6,7 @@ university: "University of Zürich, Department of Informatics"
 date: 2024-12-03
 slug: "joel-inglin"
 cover: "images/covers/joel-inglin.png"
+cover_alt: "Two axial abdominal CT slices through the liver, side by side"
 summary: >-
   A radiomic biomarker is only useful if it does not change every time the scanner
   settings do. This thesis looked for image features that stay both stable and

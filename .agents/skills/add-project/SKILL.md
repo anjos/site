@@ -21,6 +21,7 @@ all from Zotero), and supervised theses.
    title: "Human-readable title"
    weight: 40                       # controls order on /projects/ (lower = earlier)
    cover: "images/covers/<file>"    # optional; must exist under static/images/covers/
+   cover_alt: "<what the image shows>"  # required with a cover: its alt text
    summary: "One-sentence overview."
    partners: ["Partner A", "Partner B"]
    research_outputs:                # a SELECTION of key publications, by DOI or by an

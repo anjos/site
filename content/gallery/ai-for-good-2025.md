@@ -4,6 +4,7 @@ date: 2025-07-11
 slug: "ai-for-good-2025"
 institution: "ITU, Geneva"
 cover: "images/covers/ai-for-good-2025-group.jpg"
+cover_alt: "Six panellists standing on stage at the AI for Good Global Summit 2025, in front of the session's title slide"
 summary: "The Strategy and Frameworks panel of the session on enabling AI for health innovation and access."
 ---
 

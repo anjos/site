@@ -6,6 +6,7 @@ university: "EPFL, School of Life Sciences"
 date: 2023-01-27
 slug: "victor-amiot"
 cover: "images/covers/victor-amiot.jpg"
+cover_alt: "Fluorescein angiogram of a retina with vasculitis lesions highlighted"
 summary: >-
   Vasculitis inflames the blood vessels at the back of the eye and can cost a
   patient their sight. This thesis built an automatic pipeline that detects and

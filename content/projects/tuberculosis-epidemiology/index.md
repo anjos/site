@@ -2,6 +2,7 @@
 title: "Epidemiology — Anticipating Risk"
 weight: 35
 cover: "images/covers/diabetic-foot-thermogram.jpg"
+cover_alt: "Infrared thermogram of the soles of both feet, colour-coded by skin temperature"
 summary: >-
   Machine learning on routine clinical records, chest radiographs, and
   patient-contact networks to flag who is most at risk — from diabetic-foot

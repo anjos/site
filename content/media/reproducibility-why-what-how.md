@@ -3,6 +3,7 @@ title: "Reproducibility in data sciences: why, what, and how"
 date: 2021-04-29
 slug: "reproducibility-why-what-how"
 cover: "images/covers/reproducible-research.png"
+cover_alt: "A grey recycling symbol: three arrows following one another in a loop"
 summary: >-
   An invited talk at the University of Zurich on the background, motivations and
   methodology of reproducible research.

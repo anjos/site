@@ -6,6 +6,7 @@ university: "VUB, Brussels Faculty of Engineering (BRUFACE)"
 date: 2026-08-13
 slug: "alexis-bollengier"
 cover: "images/covers/alexis-bollengier.png"
+cover_alt: "EEG trace with a sleep-spindle interval highlighted, above its short-time Fourier transform spectrogram"
 summary: >-
   Sleep spindles are second-long bursts in the EEG whose shape tracks memory and
   brain health, and counting them by hand does not scale. This thesis asked whether

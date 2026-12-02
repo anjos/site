@@ -4,6 +4,7 @@ date: 2026-09-12
 slug: "idiap-open-day-2026"
 institution: "Idiap, Martigny"
 cover: "images/covers/idiap-open-day-2026.jpg"
+cover_alt: "Four panellists in conversation at the Idiap Open Day 2026, a slide on AI in the service of people behind them"
 summary: "Visitors, demonstrations and panel discussions at the Idiap Open Day on 12 September 2026."
 ---
 

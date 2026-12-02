@@ -3,6 +3,7 @@ title: "Article: \"L'IA est utile dans tous les secteurs de la médecine\""
 date: 2022-01-11
 slug: "cooperation"
 cover: "images/covers/andre-anjos-retina.jpg"
+cover_alt: "André Anjos pointing at a retinal fundus photograph on a laptop screen"
 summary: >-
   A short interview for Cooperation, a periodical published by the COOP group in
   Switzerland (in French).

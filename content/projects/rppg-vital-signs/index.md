@@ -4,6 +4,7 @@ weight: 85
 archived: true
 period: "2016–2017"
 cover: "images/covers/rppg-manhob-hci-tagging.png"
+cover_alt: "Face of a participant wearing an EEG cap, the cheeks and chin outlined for remote photoplethysmography"
 summary: >-
   Reproducible, camera-based estimation of vital signs, putting remote
   photoplethysmography on a shared, openly benchmarked footing.

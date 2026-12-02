@@ -19,7 +19,7 @@
 <li class="card{{ if $vertical }} card--vertical{{ end }}">
   {{- with $p.Params.cover }}
   <div class="card__frame">
-    <img class="card__cover" src="{{ (relURL .) }}" alt="" loading="lazy"
+    <img class="card__cover" src="{{ (relURL .) }}" alt="{{ $p.Params.cover_alt }}" loading="lazy"
       {{- with $p.Params.cover_position }} style="object-position: {{ . }}"{{ end }}>
   </div>
   {{- end }}

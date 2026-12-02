@@ -6,6 +6,7 @@ university: "University of Zürich, Department of Informatics"
 date: 2025-12-09
 slug: "daniel-lutziger"
 cover: "images/covers/daniel-lutziger.png"
+cover_alt: "Diagram of channel-wise attention over stacked five-second patches of multi-channel EEG"
 summary: >-
   Sleep is diagnosed from all-night recordings, but models are usually built one
   task and one sensor setup at a time. This thesis built a reusable foundation

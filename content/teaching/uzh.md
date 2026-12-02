@@ -4,6 +4,7 @@ date: 2022-06-29
 slug: "uzh"
 institution: "University of Zurich"
 cover: "images/covers/uzh.jpg"
+cover_alt: "The main building of the University of Zurich"
 summary: >-
   Summer school at the University of Zurich: actionable guidelines for turning
   non-reproducible scripts with hard-coded parameters into reusable software,

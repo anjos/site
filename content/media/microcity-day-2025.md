@@ -3,6 +3,7 @@ title: "MICROCITY Day: round table on diagnostics and connected health"
 date: 2025-03-19
 slug: "microcity-day-2025"
 cover: "images/covers/microcity-day-2025.jpg"
+cover_alt: "Round table at MICROCITY Day 2025 on diagnostics and connected health, the speakers' portraits projected above them"
 cover_position: "center bottom"
 summary: >-
   A round table on "Diagnostic et santé connectée" at the third MICROCITY Day in

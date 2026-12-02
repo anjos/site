@@ -6,6 +6,7 @@ university: "University of Zürich"
 date: 2023-09-01
 slug: "oezguer-gueler"
 cover: "images/covers/oezguer-gueler.png"
+cover_alt: "Chest X-rays overlaid with saliency heat maps showing the regions behind tuberculosis predictions"
 summary: >-
   Deep networks can flag active tuberculosis on chest X-rays, but can we trust the
   heatmaps that explain them? This thesis measured which explanation methods are

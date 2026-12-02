@@ -2,6 +2,7 @@
 title: "Ophthalmology — Retinal Image Analysis"
 weight: 20
 cover: "images/covers/xiao-tan.png"
+cover_alt: "Four retinal fundus images with vessel segmentations overlaid, each from a different mix of labelled and unlabelled datasets"
 summary: >-
   Segmentation and analysis of retinal fundus images (vessels, optic disc, blood
   flow) with minimalistic, reproducible, and clinically deployable models.

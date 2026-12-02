@@ -6,6 +6,7 @@ university: "UniDistance, Brig (Master in AI, jointly with Idiap)"
 date: 2022-06-19
 slug: "driss-khalil"
 cover: "images/covers/driss-khalil.png"
+cover_alt: "Multi-task model: retinal fundus images pass through a shared encoder to task-specific decoders for vessel and lesion segmentation"
 summary: >-
   Many blinding eye diseases show no early symptoms. This thesis worked toward
   interpretable screening from ordinary retinal photographs by teaching a single

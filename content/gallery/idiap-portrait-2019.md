@@ -4,6 +4,7 @@ date: 2019-04-11
 slug: "idiap-portrait-2019"
 institution: "Idiap, Martigny"
 cover: "images/covers/idiap-portrait-2019.jpg"
+cover_alt: "André Anjos holding a laptop that shows a retinal fundus photograph"
 summary: "Holding a laptop showing a retinal fundus image, taken at Idiap for the institute's website."
 ---
 

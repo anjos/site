@@ -4,6 +4,7 @@ date: 2002-07-18
 slug: "cern-ministerial-visit-2002"
 institution: "CERN, Geneva"
 cover: "images/covers/andreanjos-minister.jpg"
+cover_alt: "Five men standing in the ATLAS assembly hall at CERN during the Brazilian ministerial visit of 2002"
 summary: "In the ATLAS assembly hall during the visit of the Brazilian Minister of State for Science and Technology."
 ---
 

@@ -3,6 +3,7 @@ title: "Talk at the Valais/Wallis AI Workshop: reproducibility in research"
 date: 2017-03-24
 slug: "rr-wallis"
 cover: "images/covers/reproducibility-24.03.2017.png"
+cover_alt: "André Anjos speaking at a lectern at the Valais/Wallis AI Workshop, 2017"
 summary: >-
   A talk at the Valais/Wallis AI workshop on reproducible research.
 ---

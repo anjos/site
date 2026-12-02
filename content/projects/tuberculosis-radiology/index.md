@@ -2,6 +2,7 @@
 title: "Radiology — Robust Image Analysis"
 weight: 30
 cover: "images/covers/ptb-cxr.jpg"
+cover_alt: "Frontal chest X-ray of a patient with pulmonary tuberculosis"
 summary: >-
   Interpretable, generalisable computer-aided analysis of radiological images —
   detecting tuberculosis on chest X-rays and extracting stable quantitative

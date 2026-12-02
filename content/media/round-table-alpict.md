@@ -3,6 +3,7 @@ title: "Round table on \"AI in Health\""
 date: 2021-11-11
 slug: "round-table-alpict"
 cover: "images/covers/round-table-alpict.jpg"
+cover_alt: "Seven panellists seated for an alp ict round table on AI in health, Idiap banners behind them"
 summary: >-
   A round table on the role of AI in health, part of the Industry Connect
   programme sponsored by alp+ict, CimArk and Idiap (in French).

@@ -6,6 +6,7 @@ university: "UniDistance, Brig (Master in AI, jointly with Idiap)"
 date: 2023-02-02
 slug: "geoffrey-raposo"
 cover: "images/covers/geoffrey-raposo.png"
+cover_alt: "Two pipelines for active tuberculosis detection from chest X-rays: direct, and indirect through intermediate radiological signs"
 summary: >-
   Tuberculosis is often diagnosed from chest X-rays where specialists are scarce.
   This thesis built an interpretable, generalisable way to detect it by reading

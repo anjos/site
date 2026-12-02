@@ -6,6 +6,7 @@ university: "EPFL"
 date: 2022-08-30
 slug: "maxime-delitroz"
 cover: "images/covers/maxime-delitroz.png"
+cover_alt: "Fluorescence microscopy of developing motor neurons, with ground truth, model segmentation and error maps"
 summary: >-
   The shape of a neuron carries clues to disease. This thesis automated the
   segmentation of motor neurons in microscopy so that the morphological changes of

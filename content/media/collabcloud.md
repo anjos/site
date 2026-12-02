@@ -3,6 +3,7 @@ title: "La Loterie Romande soutient CollabCloud"
 date: 2024-10-21
 slug: "collabcloud"
 cover: "images/covers/collabcloud.jpg"
+cover_alt: "A human hand reaching toward a robotic hand"
 summary: >-
   A portrait of CollabCloud published by the Loterie Romande, whose grant
   bought the platform's first computing hardware and an assistive robot

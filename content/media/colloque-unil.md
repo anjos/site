@@ -3,6 +3,7 @@ title: "Is Computer-Aided Diagnosis fair towards minorities?"
 date: 2022-02-10
 slug: "colloque-unil"
 cover: "images/covers/fair-unfair.jpg"
+cover_alt: "A hand with chalk crossing out 'UN' in the word 'UNFAIR' on a blackboard, leaving 'FAIR'"
 summary: >-
   An invited talk on fairness in machine learning applied to computer-aided
   diagnosis, at the University of Lausanne.

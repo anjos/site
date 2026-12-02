@@ -6,6 +6,7 @@ university: "UniDistance, Brig (Master in AI, jointly with Idiap)"
 date: 2020-08-01
 slug: "colombine-verzat"
 cover: "images/covers/thesis-colombine-verzat.png"
+cover_alt: "Infographic contrasting latent and active tuberculosis in the lungs"
 summary: >-
   Preventive tuberculosis therapy works, but its side effects make patients stop.
   This thesis asked whether the patients most at risk of those side effects can be

@@ -6,6 +6,7 @@ university: "University of Zürich, Department of Informatics"
 date: 2023-02-27
 slug: "xiao-tan"
 cover: "images/covers/xiao-tan.png"
+cover_alt: "Four retinal fundus images with vessel segmentations overlaid, each from a different mix of labelled and unlabelled datasets"
 summary: >-
   Labelling retinal images pixel by pixel is slow and expensive. This thesis
   learned to segment retinal vessels while leaning on unlabelled images, so good

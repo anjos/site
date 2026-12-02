@@ -3,6 +3,7 @@ title: "Forum des 100: démocratiser l'accès à la puissance de l'IA"
 date: 2024-10-31
 slug: "forum-des-100"
 cover: "images/covers/forum-des-100-2024-stage.jpg"
+cover_alt: "The Forum des 100 stage in 2024, the giant screen announcing André Anjos's talk on democratising access to AI computing power"
 summary: >-
   An intervention at the 20th Forum des 100, the annual gathering organised by
   Le Temps, on democratising access to the computing power behind AI.

@@ -6,6 +6,7 @@ university: "University of Zürich, Department of Informatics"
 date: 2025-12-02
 slug: "maximilian-achakri"
 cover: "images/covers/maximilian-achakri.png"
+cover_alt: "Renal angiogram showing beaded narrowing of the renal artery in fibromuscular dysplasia"
 summary: >-
   Fibromuscular dysplasia shows up as subtle abnormalities in the arteries and is
   easily missed. This thesis trained deep-learning models to detect them in

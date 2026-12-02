@@ -4,6 +4,7 @@ date: 2026-06-25
 slug: "uveitis-hojg-2026"
 institution: "Hôpital ophtalmique Jules-Gonin, Lausanne"
 cover: "images/covers/uveitis-imagin-air-hojg-2026.jpg"
+cover_alt: "The uveitis working group on a spiral staircase at the Jules-Gonin Eye Hospital, 2026"
 summary: "The clinical and research working group behind the uveitis project, at the Jules-Gonin Eye Hospital."
 ---
 

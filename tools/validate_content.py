@@ -84,6 +84,30 @@ def check_descriptions(errors: list[str]) -> None:
             )
 
 
+def check_cover_alts(errors: list[str]) -> None:
+    """Require a ``cover_alt`` on every content page that sets a ``cover``.
+
+    The cover is rendered as an ``<img>`` on listing cards and at the top of
+    project and thesis pages, and its ``alt`` comes from ``cover_alt``. Without
+    it the image has no text alternative: screen readers skip it, and search
+    engines (Bing Webmaster Tools among them) flag the page. Describe what the
+    picture shows, not the page title, which already sits next to it.
+
+    Parameters
+    ----------
+    errors
+        Accumulator; one message is appended per page with a cover but no
+        ``cover_alt``.
+    """
+    for md in sorted(CONTENT.rglob("*.md")):
+        fm = parse_front_matter(md)
+        if fm.get("cover") and not fm.get("cover_alt"):
+            errors.append(
+                f"{md.relative_to(ROOT)}: `cover` needs a `cover_alt` describing "
+                "the image (its alt text)"
+            )
+
+
 def check_static(errors: list[str]) -> None:
     """static/ may only hold optimised covers and site chrome, all under the size
     cap. Anything else belongs on Idiap (see AGENTS.md, "Large assets")."""
@@ -200,6 +224,7 @@ def main() -> int:
 
     # ---- Meta descriptions ---------------------------------------------- #
     check_descriptions(errors)
+    check_cover_alts(errors)
 
     # ---- Assets ---------------------------------------------------------- #
     check_static(errors)

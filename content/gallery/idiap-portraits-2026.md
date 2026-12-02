@@ -4,6 +4,7 @@ date: 2026-07-24
 slug: "idiap-portraits-2026"
 institution: "Idiap, Martigny"
 cover: "images/covers/idiap-portrait-2026-1.jpg"
+cover_alt: "André Anjos, arms crossed, in a green shirt"
 cover_position: "center top"
 summary: "Four trial portraits taken at Idiap for the institute's new website."
 ---

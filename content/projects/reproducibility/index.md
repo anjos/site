@@ -2,6 +2,7 @@
 title: "Reproducible Research and Open Science"
 weight: 80
 cover: "images/covers/reproducible-research.png"
+cover_alt: "A grey recycling symbol: three arrows following one another in a loop"
 summary: >-
   Software suites and open platforms that make computational research repeatable,
   shareable, extensible, and stable, including the BEAT open-science platform.

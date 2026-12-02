@@ -4,6 +4,7 @@ date: 2015-07-22
 slug: "reproducible-research"
 institution: "UNESP Bauru, Brazil"
 cover: "images/covers/unesp-bauru.jpg"
+cover_alt: "The UNESP water tower on the Bauru campus, Brazil"
 summary: >-
   A hands-on course given at UNESP Bauru, Brazil, on reproducible research for
   engineers working with software in pattern recognition and machine learning.

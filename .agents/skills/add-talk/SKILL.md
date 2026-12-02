@@ -16,6 +16,7 @@ description: Add a talk, interview, or press item to the Media section of anjos.
    date: 2024-05-20
    slug: "<slug>"
    cover: "images/covers/<file>"    # optional; must exist under static/images/covers/
+   cover_alt: "<what the image shows>"  # required with a cover: its alt text
    summary: "One sentence: venue/outlet and what it was about."
    ---
 

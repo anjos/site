@@ -6,6 +6,7 @@ university: "EPFL, Electrical Engineering"
 date: 2022-02-01
 slug: "antonio-morais"
 cover: "images/covers/antonio-morais.png"
+cover_alt: "Overlapping Monte Carlo histograms of the posterior F1-score of two systems"
 summary: >-
   On a small test set, is model A really better than model B, or did it just get
   lucky? This thesis expresses common performance measures as probability

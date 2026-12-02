@@ -3,6 +3,7 @@ title: "Medical AI Group winter dinner"
 date: 2025-12-12
 slug: "medai-winter-dinner-2025"
 cover: "images/covers/medai-winter-dinner-2025-1.jpg"
+cover_alt: "Medical AI Group members sharing a fondue at their 2025 winter dinner"
 summary: "The group's traditional annual winter dinner, around a fondue."
 ---
 

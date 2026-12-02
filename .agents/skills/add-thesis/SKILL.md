@@ -50,6 +50,7 @@ date: 2023-01-27                 # manuscript delivery date (marks the end of th
 slug: "student-name"
 cover: "images/covers/<file>"    # the representative lead image; must exist under
                                  # static/images/covers/, optimised (see below)
+cover_alt: "<what the image shows>"  # required with a cover: its alt text
 summary: >-                      # PLAIN-LANGUAGE synopsis for the list-page card only
   Two or three sentences a general reader understands. NOT shown on the page body.
 projects: ["<project-id>"]       # one or more existing project ids (folder names)

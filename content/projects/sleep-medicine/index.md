@@ -2,6 +2,7 @@
 title: "Neurophysiology — Sleep Medicine"
 weight: 12
 cover: "images/covers/samuel-michel.png"
+cover_alt: "Map of EEG electrode positions on the scalp, coloured by which sleep datasets record each channel"
 summary: >-
   Generalisable, reproducible automatic sleep-stage classification from
   polysomnography, working toward foundation models for sleep medicine.

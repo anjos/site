@@ -33,7 +33,7 @@
 
   {{/* The cover sits here, not above the title, so a `<small>Cover: …</small>`
        credit written as the first block of the body reads as its caption. */}}
-  {{ with .Params.cover }}<img class="project-cover" src="{{ (relURL .) }}" alt="" loading="lazy">{{ end }}
+  {{ with .Params.cover }}<img class="project-cover" src="{{ (relURL .) }}" alt="{{ $.Params.cover_alt }}" loading="lazy">{{ end }}
 
   {{ .Content }}
 

@@ -3,6 +3,7 @@ title: "AI for Good Summit: enabling AI for health innovation and access"
 date: 2025-07-11
 slug: "ai-for-good-2025"
 cover: "images/covers/ai-for-good-2025-panel.jpg"
+cover_alt: "Panel at the AI for Good Global Summit 2025: three speakers seated, a moderator at the lectern, the audience in the foreground"
 summary: >-
   Composed and took part in the "Strategy and Frameworks" panel of the AI for
   Good Summit session on health, presenting Integrity-Driven Health AI.

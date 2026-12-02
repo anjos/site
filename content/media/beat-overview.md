@@ -3,6 +3,7 @@ title: "Overview of the BEAT platform"
 date: 2016-03-16
 slug: "beat-overview"
 cover: "images/covers/beat-toolchain.png"
+cover_alt: "BEAT platform toolchain: training, template and probe blocks wired through a scoring block to an analysis block"
 summary: >-
   An introductory video to the BEAT platform for open science and reproducible
   research.

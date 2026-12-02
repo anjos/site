@@ -6,6 +6,7 @@ hidedate: true
 slug: "fspr"
 institution: "EPFL, Lausanne"
 cover: "images/covers/epfl-rolex-learning-center.jpg"
+cover_alt: "The Rolex Learning Center on the EPFL campus in Lausanne"
 summary: >-
   EE-612 at EPFL: fundamental tools of machine learning and pattern
   recognition, from basics to deep learning, for Ph.D. students.

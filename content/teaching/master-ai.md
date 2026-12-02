@@ -6,6 +6,7 @@ hidedate: true
 slug: "master-ai"
 institution: "Idiap & Unidistance"
 cover: "images/covers/idiap-building.jpg"
+cover_alt: "The Idiap Research Institute building in Martigny, snow-capped Alps behind it"
 summary: >-
   Three modules taught between 2019 and 2023 to master students of the Master in
   AI run by the Idiap Research Institute with Unidistance: open science and

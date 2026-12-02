@@ -739,6 +739,9 @@ the same data as the pages, so none of it can drift.
   first two on every page, because pages without them all shared the site
   default. Use `summary` where a subtitle should show, and `description` where
   it should not (sections, home, about).
+- **Cover alt text**: every `cover:` needs a `cover_alt:` saying what the
+  picture shows; it becomes the `alt` on cards and page heads, and
+  `check-content` enforces it. Do not repeat the title, which sits beside it.
 - **Open Graph / Twitter card**: the image is the page's `cover`, else the
   portrait.
 - **JSON-LD** (`layouts/partials/jsonld.html`):
@@ -785,6 +788,8 @@ in `tools/validate_content.py`.
 title: "Retinal Image Analysis"
 weight: 10                       # ordering on the Projects page
 cover: "images/covers/foo.png"   # optional; must exist under static/
+cover_alt: "Fundus photograph with vessels segmented"  # required with a cover:
+                                 # the image's alt text — say what it shows
 cover_position: "50% 20%"        # optional CSS object-position; re-aims the 3:2
                                  # centre-crop cards apply to the cover
 summary: "One-sentence overview."   # required

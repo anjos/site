@@ -1,7 +1,8 @@
 # SPDX-FileCopyrightText: Copyright © 2026 Idiap Research Institute <contact@idiap.ch>
 #
 # SPDX-License-Identifier: BSD-3-Clause
-"""Every page needs its own meta description. See AGENTS.md, "Discoverability"."""
+"""Every page needs its own meta description, and every cover its alt text. See
+AGENTS.md, "Discoverability"."""
 
 import pathlib
 import sys
@@ -22,3 +23,20 @@ def test_check_descriptions_accepts_summary_or_description(tmp_path, monkeypatch
     vc.check_descriptions(errors)
     assert len(errors) == 1
     assert "content/bare.md" in errors[0]
+
+
+def test_check_cover_alts_requires_alt_with_cover(tmp_path, monkeypatch):
+    monkeypatch.setattr(vc, "ROOT", tmp_path)
+    monkeypatch.setattr(vc, "CONTENT", tmp_path / "content")
+    (tmp_path / "content").mkdir()
+    (tmp_path / "content" / "ok.md").write_text(
+        '---\ncover: "images/covers/a.jpg"\ncover_alt: "A retina"\n---\n'
+    )
+    (tmp_path / "content" / "none.md").write_text('---\ntitle: "No cover"\n---\n')
+    (tmp_path / "content" / "bad.md").write_text(
+        '---\ncover: "images/covers/b.jpg"\n---\n'
+    )
+    errors = []
+    vc.check_cover_alts(errors)
+    assert len(errors) == 1
+    assert "content/bad.md" in errors[0]
