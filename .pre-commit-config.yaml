@@ -14,6 +14,8 @@ repos:
       - id: forbid-submodules
       - id: check-toml
       - id: check-json
+        # Hugo templates for JSON output are Go templates, not JSON.
+        exclude: ^layouts/
       - id: check-yaml
       - id: check-merge-conflict
       - id: detect-private-key

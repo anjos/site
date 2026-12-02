@@ -1,0 +1,52 @@
+{{- /* schema.org structured data, for search engines and agents. Built as dicts
+       and serialised with jsonify, so nothing is hand-escaped.
+
+       Home: WebSite + Person. /about/: ProfilePage whose mainEntity is the
+       Person. Project pages: ResearchProject with the Person, Idiap and the
+       `partners:` front matter as members. Other pages carry nothing — a
+       wrong type is worse than none.
+
+       The Person is defined once here; the other nodes point at it by @id. */ -}}
+{{- $personID := printf "%s#person" site.BaseURL -}}
+{{- $idiap := dict "@type" "ResearchOrganization" "name" "Idiap Research Institute" "url" "https://www.idiap.ch/" -}}
+{{- $sameAs := slice -}}
+{{- range site.Params.social }}{{ $sameAs = $sameAs | append .url }}{{ end -}}
+{{- $person := dict
+    "@type" "Person"
+    "@id" $personID
+    "name" site.Params.author
+    "url" site.BaseURL
+    "image" site.Params.photo
+    "jobTitle" site.Params.role
+    "worksFor" $idiap
+    "email" (printf "mailto:%s" site.Params.email)
+    "description" (hugo.Data.bio.one_liner | plainify)
+    "knowsAbout" (hugo.Data.interests.entries | default (slice))
+    "sameAs" $sameAs
+    "identifier" (dict "@type" "PropertyValue" "propertyID" "ORCID" "value" site.Params.orcid) -}}
+
+{{- $data := dict -}}
+{{- if .IsHome -}}
+  {{- $site := dict "@type" "WebSite" "@id" (printf "%s#website" site.BaseURL) "url" site.BaseURL "name" site.Title "description" site.Params.description "inLanguage" "en" "publisher" (dict "@id" $personID) -}}
+  {{- $data = dict "@context" "https://schema.org" "@graph" (slice $site $person) -}}
+{{- else if eq .RelPermalink "/about/" -}}
+  {{- $data = dict "@context" "https://schema.org" "@type" "ProfilePage" "url" .Permalink "mainEntity" $person -}}
+{{- else if and .IsPage (eq .Section "projects") -}}
+  {{- $members := slice (dict "@id" $personID) $idiap -}}
+  {{- range .Params.partners -}}
+    {{- $n := . }}{{ if reflect.IsMap . }}{{ $n = .name }}{{ end -}}
+    {{- $members = $members | append (dict "@type" "Organization" "name" $n) -}}
+  {{- end -}}
+  {{- $data = dict
+      "@context" "https://schema.org"
+      "@type" "ResearchProject"
+      "name" .Title
+      "url" .Permalink
+      "description" (.Params.summary | plainify)
+      "parentOrganization" $idiap
+      "member" $members -}}
+  {{- with .Params.cover }}{{ $data = merge $data (dict "image" (absURL .)) }}{{ end -}}
+{{- end -}}
+{{- with $data }}
+<script type="application/ld+json">{{ . | jsonify | safeJS }}</script>
+{{- end }}

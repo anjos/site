@@ -728,6 +728,42 @@ ORCID. ORCID may star more than the page shows; the reverse fails the build. It
 reads ORCID's undocumented `featuredWorks.json` (the v3.0 API does not expose
 starred status), so a fetch failure warns instead of breaking a deploy.
 
+## Discoverability (search engines and agents)
+
+The site is written to be found by people looking for medical-AI collaborators,
+and to be read by the agents working for them. Everything here is generated from
+the same data as the pages, so none of it can drift.
+
+- **Meta description**: `layouts/partials/head.html` takes `description`, else
+  `summary`, else `params.description`. `check-content` requires one of the
+  first two on every page, because pages without them all shared the site
+  default. Use `summary` where a subtitle should show, and `description` where
+  it should not (sections, home, about).
+- **Open Graph / Twitter card**: the image is the page's `cover`, else the
+  portrait.
+- **JSON-LD** (`layouts/partials/jsonld.html`):
+  - home: `WebSite` + `Person`
+  - `/about/`: a `ProfilePage` around the `Person`
+  - projects: `ResearchProject`, with `partners:` as members
+  The Person is defined once and referenced by `@id`. Its `knowsAbout` is
+  `data/interests.json`.
+- **Agent endpoints**, all Hugo output formats declared in `hugo.toml`:
+  - `/llms.txt` (`layouts/index.llms.txt`, per llmstxt.org)
+  - an `index.md` twin of every regular page (`layouts/_default/single.markdown.md`;
+    projects also list their partners, resolved outputs and theses)
+  - `/outputs/index.json`, which is `data/outputs.json` as published
+  Shortcodes that a twin renders need a `.markdown.md` sibling (see `bio`,
+  `partners-all`), or the Markdown fills with HTML. The per-type pages under
+  `/outputs/<type>/` deliberately have no twin, because their body is all template.
+- **`robots.txt`** allows every crawler, AI crawlers included. Being cited by
+  assistants is a goal, not a leak.
+- **Sitemap `lastmod`** comes from git (`enableGitInfo`). That is why the CI
+  checkout uses `fetch-depth: 0`.
+- **`/collaborate/`** is the page this all points at. Its "Current partners"
+  list is aggregated from every non-archived project's `partners:`
+  (`layouts/partials/partners-current.html`), so spell a partner the same way
+  everywhere or it shows twice.
+
 ## Adding content
 
 Each content type has a skill under `.claude/skills/` — prefer them:

@@ -8,11 +8,16 @@
     {{ $slug := .typeslug }}
     {{ if and $slug (not (in $seen $slug)) }}
       {{ $seen = $seen | append $slug }}
+      {{ $n := len (where $data.entries "typeslug" $slug) }}
+      {{/* No Markdown twin: the list is all template, so it would be empty.
+           Agents get the same data from /outputs/index.json. */}}
       {{ $.AddPage (dict
         "kind" "page"
         "path" $slug
         "title" (printf "Research Outputs: %s" .type)
-        "params" (dict "typeslug" $slug "typelabel" .type)
+        "outputs" (slice "html")
+        "params" (dict "typeslug" $slug "typelabel" .type
+          "summary" (printf "%d research outputs of type %s by André Anjos, newest first, with DOIs and open PDFs where available." $n .type))
       ) }}
     {{ end }}
   {{ end }}

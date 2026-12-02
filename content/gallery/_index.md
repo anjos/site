@@ -1,5 +1,6 @@
 ---
 title: "Photo Gallery"
+description: "Photographs of André Anjos and the Idiap Medical AI Group at events, talks and group gatherings."
 card_date_format: "January 2006"
 ---
 

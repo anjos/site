@@ -1,5 +1,8 @@
 ---
 title: "Research Outputs"
+description: "Research outputs of André Anjos: journal and conference papers, preprints, patents, theses, open datasets and open-source software in medical AI, biometrics and reproducible research."
+# html plus /outputs/index.json, the same data for agents (layouts/outputs/list.json).
+outputs: ["html", "json"]
 # Hand-curated highlights, shown above the full list as a 2x2. Each entry is a
 # DOI or a Zotero BetterBibTeX citation key from data/outputs.json — the same
 # reference format project pages use in `research_outputs:`. An entry that no

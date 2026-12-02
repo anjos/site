@@ -1,5 +1,6 @@
 ---
 title: "Funding"
+description: "Research grants led by André Anjos in medical AI — Swiss National Science Foundation, Innosuisse and foundation funding — and earlier grants he contributed to."
 ---
 
 Competitive grants and mandates supporting my research as a principal

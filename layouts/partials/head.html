@@ -2,17 +2,39 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {{- $title := .Title -}}
 {{- $isHome := .IsHome -}}
-<title>{{ if $isHome }}{{ site.Title }}{{ else }}{{ $title }} · {{ site.Title }}{{ end }}</title>
+{{- /* Content writes `summary:` (shown on cards and as the page subtitle), and
+       section/home pages that should not show a subtitle write `description:`.
+       Reading only .Description made every page fall back to the site default,
+       so search engines saw one description for the whole site. */ -}}
+{{- $desc := .Description | default .Params.summary | default site.Params.description | plainify | htmlUnescape -}}
+{{- $fullTitle := cond $isHome (printf "%s · %s" site.Title site.Params.tagline) (printf "%s · %s" $title site.Title) -}}
+{{- $image := site.Params.photo -}}
+{{- with .Params.cover }}{{ $image = . }}{{ end -}}
+<title>{{ $fullTitle }}</title>
 <meta name="author" content="{{ site.Params.author }}">
-<meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
+<meta name="description" content="{{ $desc }}">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="{{ .Permalink }}">
+{{- /* Agent-readable alternates: the page as Markdown, and llms.txt. */}}
+{{- with .OutputFormats.Get "markdown" }}
+<link rel="alternate" type="text/markdown" href="{{ .Permalink }}">
+{{- end }}
+{{- with site.Home.OutputFormats.Get "llms" }}
+<link rel="alternate" type="text/plain" title="llms.txt" href="{{ .Permalink }}">
+{{- end }}
 
-{{/* Open Graph */}}
+{{/* Open Graph + Twitter card: what LinkedIn, Slack, Mastodon etc. show. */}}
 <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
-<meta property="og:title" content="{{ if $isHome }}{{ site.Title }}{{ else }}{{ $title }}{{ end }}">
-<meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:title" content="{{ if $isHome }}{{ $fullTitle }}{{ else }}{{ $title }}{{ end }}">
+<meta property="og:description" content="{{ $desc }}">
 <meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:image" content="{{ absURL $image }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ if $isHome }}{{ $fullTitle }}{{ else }}{{ $title }}{{ end }}">
+<meta name="twitter:description" content="{{ $desc }}">
+<meta name="twitter:image" content="{{ absURL $image }}">
+{{ partial "jsonld.html" . }}
 
 {{/* No-flash theme: apply stored override before first paint. */}}
 <script>

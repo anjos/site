@@ -28,3 +28,5 @@ Switzerland
 
 For a biography and a portrait to accompany a talk or an article, see my
 [biography](/about/).
+
+To propose a research collaboration, see [how to collaborate](/collaborate/).

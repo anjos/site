@@ -1,0 +1,41 @@
+{{- /* /llms.txt (https://llmstxt.org): a Markdown index an agent can read in
+       one request. Generated from the same data as the site, so it cannot
+       drift; every regular page also has a Markdown twin at <page>/index.md. */ -}}
+# {{ site.Params.author }}
+
+> {{ hugo.Data.bio.one_liner | plainify | strings.TrimSpace }}
+
+{{ .RawContent | strings.TrimSpace }}
+
+- Role: {{ site.Params.role }}
+- Location: {{ site.Params.location }}
+- Email: {{ site.Params.email }}
+- ORCID: https://orcid.org/{{ site.Params.orcid }}
+
+## Collaborate and contact
+{{ with site.GetPage "/collaborate" }}
+- [{{ .Title }}]({{ partial "md-link.html" . }}): {{ .Params.summary | plainify }}
+{{- end }}
+{{- with site.GetPage "/contact" }}
+- [{{ .Title }}]({{ partial "md-link.html" . }}): {{ .Params.summary | plainify }}
+{{- end }}
+
+## Research projects
+{{ range (where site.RegularPages "Section" "projects").ByWeight }}
+- [{{ .Title }}]({{ partial "md-link.html" . }}): {{ .Params.summary | plainify }}
+{{- end }}
+
+## Research outputs
+{{ with site.GetPage "/outputs" }}
+- [Research outputs, as JSON]({{ with .OutputFormats.Get "json" }}{{ .Permalink }}{{ end }}): every paper, preprint, chapter, patent, thesis, dataset and software package ({{ len hugo.Data.outputs.entries }} entries), with DOIs, PDF links and companion code. Generated from Zotero.
+- [Research outputs]({{ .Permalink }}): the same, as a filterable web page
+{{- end }}
+- [Curriculum vitae (PDF)]({{ site.Params.cvURL | absURL }})
+- [Google Scholar](https://scholar.google.ch/citations?user=pAfLhMoAAAAJ)
+
+## Optional
+{{ range slice "/about" "/experience" "/funding" "/theses" "/teaching" "/media" }}
+{{- with site.GetPage . }}
+- [{{ .Title }}]({{ partial "md-link.html" . }}){{ with .Description | default .Params.summary }}: {{ . | plainify }}{{ end }}
+{{- end }}
+{{- end }}
