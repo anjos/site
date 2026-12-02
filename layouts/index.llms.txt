@@ -16,6 +16,7 @@
 {{ with site.GetPage "/collaborate" }}
 - [{{ .Title }}]({{ partial "md-link.html" . }}): {{ .Params.summary | plainify }}
 {{- end }}
+- [Idiap careers portal](https://www.idiap.ch/en/careers): the only place open, funded positions (PhD, postdoc, engineer, internship) are advertised and applied for. Individual requests for positions sent any other way go unanswered.
 {{- with site.GetPage "/contact" }}
 - [{{ .Title }}]({{ partial "md-link.html" . }}): {{ .Params.summary | plainify }}
 {{- end }}
