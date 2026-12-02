@@ -1,5 +1,6 @@
 ---
 title: "André Anjos"
+description: "André Anjos leads the Medical AI Group at the Idiap Research Institute in Martigny, Switzerland: reproducible machine learning and computer vision for clinical decision making, with hospital partners."
 ---
 
 I lead the [Medical AI Group](https://www.idiap.ch/en/research/groups/medical-artificial-intelligence)

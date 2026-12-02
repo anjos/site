@@ -6,7 +6,8 @@ Checks:
   * software/dataset entries are well-formed;
   * every thesis links to existing project ids and has required fields;
   * cover images referenced in front-matter exist under static/;
-  * static/ holds nothing but optimised covers (everything else lives on Idiap).
+  * static/ holds nothing but optimised covers (everything else lives on Idiap);
+  * every page states a `summary` or `description` (its meta description).
 
 Exits non-zero (listing every problem) if anything is wrong.
 """
@@ -57,6 +58,30 @@ def parse_front_matter(path: pathlib.Path) -> dict:
 
 def cover_ok(cover: str) -> bool:
     return (STATIC / cover.lstrip("/")).exists()
+
+
+def check_descriptions(errors: list[str]) -> None:
+    """Require a ``summary`` or ``description`` on every content page.
+
+    ``layouts/partials/head.html`` builds each page's meta description (what a
+    search result shows, and what agents read first) from ``description``, else
+    ``summary``, else the site-wide default. A page with neither therefore shares
+    the default with every other such page, which is exactly how the whole site
+    once ended up with a single description. ``summary`` also renders as the
+    page subtitle; ``description`` is for pages that should not show one.
+
+    Parameters
+    ----------
+    errors
+        Accumulator; one message is appended per page that states neither.
+    """
+    for md in sorted(CONTENT.rglob("*.md")):
+        fm = parse_front_matter(md)
+        if not (fm.get("summary") or fm.get("description")):
+            errors.append(
+                f"{md.relative_to(ROOT)}: missing `summary` (or `description`), "
+                "so its meta description would fall back to the site default"
+            )
 
 
 def check_static(errors: list[str]) -> None:
@@ -172,6 +197,9 @@ def main() -> int:
         cover = fm.get("cover")
         if cover and not cover_ok(cover):
             errors.append(f"{rel}: cover image not found: {cover}")
+
+    # ---- Meta descriptions ---------------------------------------------- #
+    check_descriptions(errors)
 
     # ---- Assets ---------------------------------------------------------- #
     check_static(errors)

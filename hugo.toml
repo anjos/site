@@ -1,7 +1,11 @@
 baseURL = "https://anjos.ai/"
 defaultContentLanguage = "en"
 title = "André Anjos"
-enableGitInfo = false
+# Git dates feed each page's Lastmod, hence <lastmod> in sitemap.xml. CI must
+# check out the full history (fetch-depth: 0) or every page gets one date.
+enableGitInfo = true
+# layouts/robots.txt: allow everyone, AI crawlers included, and name the sitemap.
+enableRobotsTXT = true
 enableEmoji = true
 
 # Fail the build on broken internal ref/relref links (integration test).
@@ -10,9 +14,31 @@ refLinksErrorLevel = "ERROR"
 # Pretty, hash-free URLs (parity with the old Pelican DISABLE_URL_HASH setup).
 disableKinds = ["rss"]
 
+# Agent-readable outputs (see AGENTS.md, "Discoverability"):
+#   llms.txt        the llmstxt.org index, from the home page
+#   <page>/index.md every regular page as Markdown, advertised by rel=alternate
+#   /outputs/index.json   the research outputs, straight from data/outputs.json
+#                   (enabled in content/outputs/_index.md's `outputs:`)
+[outputFormats.llms]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+[outputFormats.markdown]
+  mediaType = "text/markdown"
+  baseName = "index"
+  isPlainText = true
+  rel = "alternate"
+[outputs]
+  home = ["html", "llms"]
+  page = ["html", "markdown"]
+
 [params]
   subtitle = "Machine Learning · Computer Vision · Medical Artificial Intelligence · Reproducibility"
-  description = "Professional website of André Anjos — Medical AI, computer vision, reproducible research."
+  # The home page's <title> suffix, and the fallback meta description. Lead with
+  # what people search for: these are what a search result shows.
+  tagline = "Medical AI, Idiap Research Institute"
+  description = "André Anjos leads the Medical AI Group at the Idiap Research Institute, Switzerland: machine learning and computer vision for clinical decision making, built reproducibly with hospital partners. Open to research collaborations."
   author = "André Anjos"
   orcid = "0000-0001-7248-4014"
   email = "andre.anjos@idiap.ch"
@@ -100,17 +126,22 @@ disableKinds = ["rss"]
     pageRef = "/experience"
     weight = 62
   [[menus.main]]
+    name = "Collaborate"
+    parent = "about"
+    pageRef = "/collaborate"
+    weight = 63
+  [[menus.main]]
     name = "Contact"
     parent = "about"
     pageRef = "/contact"
-    weight = 63
+    weight = 64
   [[menus.main]]
     name = "Media"
     parent = "about"
     pageRef = "/media"
-    weight = 64
+    weight = 65
   [[menus.main]]
     name = "Photos"
     parent = "about"
     pageRef = "/gallery"
-    weight = 65
+    weight = 66

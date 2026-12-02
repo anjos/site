@@ -38,6 +38,11 @@
         {{ partial "icon.html" "cv" }}<span>Download CV</span>
       </a>
       {{- end }}
+      {{- with site.GetPage "/collaborate" }}
+      <a class="btn btn--ghost hero__collab" href="{{ .RelPermalink }}">
+        {{ partial "icon.html" "mail" }}<span>Collaborate</span>
+      </a>
+      {{- end }}
     </div>
 
     {{- /* Right column: every row here shares one width — the summary, the

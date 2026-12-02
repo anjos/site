@@ -1,0 +1,3 @@
+{{- /* The URL an agent should follow for a page: its Markdown twin when it has
+       one, else the HTML. Used by llms.txt. */ -}}
+{{- with .OutputFormats.Get "markdown" }}{{ .Permalink }}{{ else }}{{ .Permalink }}{{ end -}}

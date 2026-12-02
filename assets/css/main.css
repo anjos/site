@@ -542,6 +542,9 @@ th { color: var(--muted); font-weight: 600; white-space: nowrap; }
   font-size: var(--step--2); margin: 0;
 }
 .hero__cv { margin-top: 1.1rem; }
+/* Same width as the CV button above it, so the two stack as one column. */
+.hero__cv, .hero__collab { width: 100%; max-width: 13rem; }
+.hero__collab { margin-top: .6rem; }
 /* Every row in the right column fills it, so the summary, the pills and the
    CV/links row line up on both edges. */
 .hero__summary { margin: 0 0 1.35rem; }
@@ -627,6 +630,9 @@ th { color: var(--muted); font-weight: 600; white-space: nowrap; }
   box-shadow: var(--shadow-rest);
 }
 .btn--accent:hover { color: var(--on-accent); text-decoration: none; box-shadow: var(--shadow); }
+/* The quiet companion of .btn--accent: link-coloured label, accent rim. */
+.btn--ghost { color: var(--accent); background: var(--bg); box-shadow: inset 0 0 0 1px var(--accent-line), var(--shadow-rest); }
+.btn--ghost:hover { text-decoration: none; box-shadow: inset 0 0 0 1px var(--accent), var(--shadow); }
 
 .iconlinks { display: flex; flex-wrap: wrap; gap: .5rem; }
 .iconlink {

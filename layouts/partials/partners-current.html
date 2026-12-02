@@ -1,0 +1,14 @@
+{{- /* The partners of every non-archived project, first mention kept, Idiap's
+       own groups dropped. Returns a slice in the `partners:` item shape. */ -}}
+{{- $seen := slice -}}
+{{- $out := slice -}}
+{{- range where (where site.RegularPages "Section" "projects") "Params.archived" "!=" true -}}
+  {{- range .Params.partners -}}
+    {{- $n := . }}{{ if reflect.IsMap . }}{{ $n = .name }}{{ end -}}
+    {{- if and (not (in $n "Idiap")) (not (in $seen $n)) -}}
+      {{- $seen = $seen | append $n -}}
+      {{- $out = $out | append . -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $out -}}

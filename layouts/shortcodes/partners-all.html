@@ -1,0 +1,5 @@
+{{- /* Every partner named on a current (not archived) project, deduplicated,
+       as the same chips project pages show. Idiap's own groups are left out:
+       they are colleagues, not partners. Adding a partner to a project's
+       `partners:` is all it takes to list it here. */ -}}
+{{- partial "partners.html" (partial "partners-current.html" .) -}}

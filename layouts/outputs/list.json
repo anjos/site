@@ -1,0 +1,2 @@
+{{- /* /outputs/index.json: data/outputs.json as published, for agents. */ -}}
+{{- hugo.Data.outputs | jsonify (dict "indent" "  ") -}}

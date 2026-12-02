@@ -1,0 +1,6 @@
+# Everyone is welcome, AI crawlers included: being found and cited by
+# assistants is part of the point of this site.
+User-agent: *
+Allow: /
+
+Sitemap: {{ "sitemap.xml" | absURL }}

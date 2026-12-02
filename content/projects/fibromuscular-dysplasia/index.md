@@ -6,7 +6,7 @@ summary: >-
   Machine learning for the characterisation and diagnosis of fibromuscular
   dysplasia, in collaboration with CHUV's angiology department.
 partners:
-  - "CHUV, Lausanne University Hospital"
+  - "Lausanne University Hospital (CHUV)"
 ---
 
 <small>Cover: the diagnostic "string-of-beads" renal angiogram of medial fibromuscular
