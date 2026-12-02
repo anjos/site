@@ -39,14 +39,19 @@ patient records could help answer, I would like to hear about it.
   together.
 - **Student projects and theses.** A well-scoped master's project, co-supervised
   by a clinician and my group, is often a good way to test an idea before a
-  larger grant. We host master's theses from Swiss and EU
-  institutions.
+  larger grant. We host master's theses from Swiss and EU institutions.
 - **Self-funded theses and visits.** If you have your own funding, for example
   a scholarship, your employer or your home institution, we can host doctoral
   work or a research stay without a grant of our own. Please say so explicitly
   when you first contact me.
 - **Industry.** Applied research with companies, typically through Innosuisse
   innovation projects.
+
+> **Looking for a position?** Open, funded positions (doctoral, postdoctoral,
+> engineering or internships) are advertised **exclusively** on the
+> [Idiap careers portal](https://www.idiap.ch/en/careers), and applications go
+> through it. I cannot reply to individual requests for positions sent any other
+> way.
 
 ## How to start
 
