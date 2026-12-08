@@ -13,15 +13,15 @@
         {{- $active := or ($.IsMenuCurrent "main" .) ($.HasMenuCurrent "main" .) }}
         {{- if .HasChildren }}
         <li class="has-sub">
-          <a href="{{ .PageRef | relURL }}"{{ if $active }} aria-current="page"{{ end }}>{{ .Name }} <span class="caret" aria-hidden="true">▾</span></a>
+          <a href="{{ .URL }}"{{ if $active }} aria-current="page"{{ end }}>{{ .Name }} <span class="caret" aria-hidden="true">▾</span></a>
           <ul class="subnav">
             {{- range .Children }}
-            <li><a href="{{ .PageRef | relURL }}"{{ if ($.IsMenuCurrent "main" .) }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
+            <li><a href="{{ .URL }}"{{ if ($.IsMenuCurrent "main" .) }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
             {{- end }}
           </ul>
         </li>
         {{- else }}
-        <li><a href="{{ .PageRef | relURL }}"{{ if $active }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
+        <li><a href="{{ .URL }}"{{ if $active }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
         {{- end }}
         {{- end }}
         <li><a href="{{ site.Params.cvURL }}" class="nav-cv">CV&nbsp;↗</a></li>
