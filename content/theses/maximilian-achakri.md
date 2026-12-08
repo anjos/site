@@ -1,5 +1,6 @@
 ---
 title: "Towards Computer-Aided Diagnosis of Fibromuscular Dysplasia: Abnormality Detection in the Renal Artery Using Deep Learning"
+description: "Thesis training deep-learning models to detect fibromuscular dysplasia in renal-artery CT angiography, on a cohort of 126 scans."
 author: "Maximilian Achakri"
 level: "Master"
 university: "University of Zürich, Department of Informatics"

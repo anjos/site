@@ -1,5 +1,6 @@
 ---
 title: "Is System A Statistically Better Than System B?"
+description: "Thesis expressing performance measures as probability distributions, so that comparing two models on a small test set comes with honest uncertainty."
 author: "Antonio Morais"
 level: "Master"
 university: "EPFL, Electrical Engineering"

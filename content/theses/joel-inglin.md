@@ -1,5 +1,6 @@
 ---
 title: "Stability and Accuracy of Radiomic Features in Medical Image Classification"
+description: "Thesis searching for radiomic features of medical images that stay both stable and informative when scanner acquisition settings change."
 author: "Joël Inglin"
 level: "Master"
 university: "University of Zürich, Department of Informatics"

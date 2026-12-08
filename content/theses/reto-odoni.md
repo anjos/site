@@ -1,5 +1,6 @@
 ---
 title: "Measuring Bias in AI Anatomical Structure Segmentation Models"
+description: "Thesis measuring gender and organ-size bias in three widely used AI models that segment anatomical structures in medical scans."
 author: "Reto Odoni"
 level: "Master"
 university: "University of Zürich, Department of Informatics"

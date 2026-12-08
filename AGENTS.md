@@ -738,7 +738,9 @@ the same data as the pages, so none of it can drift.
   `summary`, else `params.description`. `check-content` requires one of the
   first two on every page, because pages without them all shared the site
   default. Use `summary` where a subtitle should show, and `description` where
-  it should not (sections, home, about).
+  it should not (sections, home, about). The one that wins must be 25–160
+  characters (`check-content` again); when a `summary` is longer, add a short
+  `description` alongside it — it changes only the meta tag, not the cards.
 - **Cover alt text**: every `cover:` needs a `cover_alt:` saying what the
   picture shows; it becomes the `alt` on cards and page heads, and
   `check-content` enforces it. Do not repeat the title, which sits beside it.

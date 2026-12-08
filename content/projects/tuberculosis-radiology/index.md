@@ -1,5 +1,6 @@
 ---
 title: "Radiology — Robust Image Analysis"
+description: "Interpretable, generalisable radiological image analysis: tuberculosis on chest X-rays and stable CT biomarkers across scanners and populations."
 weight: 30
 cover: "images/covers/ptb-cxr.jpg"
 cover_alt: "Frontal chest X-ray of a patient with pulmonary tuberculosis"

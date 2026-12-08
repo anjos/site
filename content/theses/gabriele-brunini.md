@@ -1,5 +1,6 @@
 ---
 title: "Automatic Sleep-Phase Analysis via Stateful Methods"
+description: "Thesis on stateful models for automatic sleep-phase analysis that use temporal context, and how well they carry across clinics and populations."
 author: "Gabriele Brunini"
 level: "Master"
 university: "University of Zürich, Department of Informatics"

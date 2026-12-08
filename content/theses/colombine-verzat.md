@@ -1,5 +1,6 @@
 ---
 title: "Machine Learning for Adverse-Event Detection in Latent Tuberculosis Treatment"
+description: "Thesis predicting, from routine clinical data, which patients on preventive tuberculosis therapy are most at risk of adverse events."
 author: "Colombine Verzat"
 level: "Master"
 university: "UniDistance, Brig (Master in AI, jointly with Idiap)"

@@ -1,5 +1,6 @@
 ---
 title: "IFI/UZH Summer School: From Scripts to Reusable Software and Reproducible Research"
+description: "University of Zurich summer school: turning hard-coded, non-reproducible scripts into reusable research software, with examples in Python."
 date: 2022-06-29
 slug: "uzh"
 institution: "University of Zurich"

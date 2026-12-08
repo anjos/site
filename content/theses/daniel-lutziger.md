@@ -1,5 +1,6 @@
 ---
 title: "Towards Scalable Foundation Models for Sleep EEG and Polysomnography"
+description: "Thesis building a reusable foundation model for sleep EEG and polysomnography, pretrained on about 13,000 nights of recordings."
 author: "Daniel Lutziger"
 level: "Master"
 university: "University of Zürich, Department of Informatics"

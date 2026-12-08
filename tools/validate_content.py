@@ -34,6 +34,11 @@ IDIAP_LOCAL = ROOT / "idiap-public"
 
 # What may live in static/: optimised front-matter covers, plus site chrome.
 STATIC_ALLOWED_DIRS = ("images/covers",)
+
+#: Meta-description length bounds, in characters. Search engines cut a result
+#: snippet near 160 and treat anything under 25 as missing; Bing Webmaster
+#: Tools flags pages outside this range.
+META_MIN, META_MAX = 25, 160
 STATIC_ALLOWED_FILES = (
     # Site icons, generated from the Medical AI group logo (latex/tikz/medai.svg).
     "images/favicon.svg",
@@ -61,26 +66,40 @@ def cover_ok(cover: str) -> bool:
 
 
 def check_descriptions(errors: list[str]) -> None:
-    """Require a ``summary`` or ``description`` on every content page.
+    """Require a ``summary`` or ``description`` of sensible length on every page.
 
     ``layouts/partials/head.html`` builds each page's meta description (what a
     search result shows, and what agents read first) from ``description``, else
     ``summary``, else the site-wide default. A page with neither therefore shares
     the default with every other such page, which is exactly how the whole site
     once ended up with a single description. ``summary`` also renders as the
-    page subtitle; ``description`` is for pages that should not show one.
+    page subtitle; ``description`` is for pages that should not show one, and
+    for pages whose ``summary`` is too long to double as the meta description
+    (``META_MIN``-``META_MAX`` characters).
 
     Parameters
     ----------
     errors
-        Accumulator; one message is appended per page that states neither.
+        Accumulator; one message is appended per page that states neither, or
+        whose meta description falls outside the length bounds.
     """
     for md in sorted(CONTENT.rglob("*.md")):
         fm = parse_front_matter(md)
-        if not (fm.get("summary") or fm.get("description")):
+        meta = fm.get("description") or fm.get("summary")
+        if not meta:
             errors.append(
                 f"{md.relative_to(ROOT)}: missing `summary` (or `description`), "
                 "so its meta description would fall back to the site default"
+            )
+            continue
+        # ponytail: counts the raw text; head.html also strips Markdown/HTML,
+        # which only ever makes the rendered string shorter.
+        size = len(" ".join(str(meta).split()))
+        if not META_MIN <= size <= META_MAX:
+            errors.append(
+                f"{md.relative_to(ROOT)}: meta description is {size} characters, "
+                f"outside {META_MIN}-{META_MAX}; add a shorter `description:` "
+                "(meta only — `summary:` still feeds the cards)"
             )
 
 

@@ -1,5 +1,6 @@
 ---
 title: "Trustworthy and Fair Medical AI"
+description: "Fair and clinically useful medical AI: evaluation frameworks, bias in foundation models, and utility-fairness trade-offs across patient subgroups."
 weight: 14
 cover: "images/covers/fair-unfair.jpg"
 cover_alt: "A hand with chalk crossing out 'UN' in the word 'UNFAIR' on a blackboard, leaving 'FAIR'"

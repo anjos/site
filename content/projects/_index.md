@@ -1,6 +1,6 @@
 ---
 title: "Projects"
-description: "Medical AI research projects with clinical partners: retinal imaging and uveitis, chest X-ray tuberculosis screening and epidemiology, sleep medicine, rPPG vital signs, fibromuscular dysplasia, and trustworthy, fair AI."
+description: "Medical AI projects with clinical partners: retina and uveitis, tuberculosis, sleep medicine, vital signs, vascular disease and fair AI."
 ---
 
 Selected research projects, each summarising its motivation, main achievements,

@@ -1,5 +1,6 @@
 ---
 title: "Trustworthy Biometric Verification under Spoofing Attacks: Application to the Face Mode"
+description: "Doctoral thesis on defending face recognition against spoofing with photos, videos and masks, and on measuring trustworthiness under attack."
 author: "Ivana Chingovska"
 level: "PhD"
 role: "De facto co-supervisor"

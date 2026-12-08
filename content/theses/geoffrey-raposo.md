@@ -1,5 +1,6 @@
 ---
 title: "Active Tuberculosis Detection from Frontal Chest X-ray Images"
+description: "Thesis on interpretable, generalisable active tuberculosis detection from chest X-rays, by reading radiological signs rather than the raw image."
 author: "Geoffrey Raposo"
 level: "Master"
 university: "UniDistance, Brig (Master in AI, jointly with Idiap)"

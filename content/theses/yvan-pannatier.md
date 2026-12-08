@@ -1,5 +1,6 @@
 ---
 title: "Clinically Interpretable Computer-Aided Diagnostic Tool for Fibromuscular Dysplasia Detection"
+description: "Thesis on neural networks that detect rare fibromuscular dysplasia in medical imaging and explain their decisions to clinicians."
 author: "Yvan Pannatier"
 level: "Master"
 university: "University of Geneva, Faculty of Science (MSc Computer Science)"

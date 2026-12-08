@@ -1,5 +1,6 @@
 ---
 title: "Master in Artificial Intelligence: Modules M05, M06 and M08"
+description: "Modules M05 (open science and ethics), M06 and M08 (machine learning) of the Idiap-UniDistance Master in AI, taught from 2019 to 2023."
 date: 2023-04-13T21:30:00Z
 years: "2019–2023"
 hidedate: true

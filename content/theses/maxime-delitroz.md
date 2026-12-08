@@ -1,5 +1,6 @@
 ---
 title: "Automated Segmentation of Developing Motor Neurons in Fluorescence Microscopy"
+description: "Thesis automating motor-neuron segmentation in fluorescence microscopy, so the morphology changes of ALS can be studied at scale."
 author: "Maxime Délitroz"
 level: "Master"
 university: "EPFL"

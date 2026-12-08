@@ -1,6 +1,6 @@
 ---
 title: "Short biography"
-description: "Biography of André Anjos, head of the Medical AI Group at the Idiap Research Institute: from neural networks at CERN to biometrics and medical AI. Long, short and one-line versions."
+description: "Biography of André Anjos, head of Idiap's Medical AI Group: from neural networks at CERN to biometrics and medical AI."
 slug: "about"
 ---
 

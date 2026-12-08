@@ -1,5 +1,6 @@
 ---
 title: "Evaluating Cross-Domain Adaptation Strategies for Foundation Models: A Study on Fluorescein Angiography"
+description: "Thesis adapting fundus-image foundation models to fluorescein angiography efficiently, including uveitis grading with the Jules-Gonin Eye Hospital."
 author: "Roberto Pulvirenti"
 level: "Master"
 university: "Politecnico di Torino, MSc in Artificial Intelligence & Data Analytics"

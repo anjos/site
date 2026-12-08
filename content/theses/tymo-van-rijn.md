@@ -1,5 +1,6 @@
 ---
 title: "Beyond the Last Frame: Temporal Deep Learning for Automated Grading of Retinal Inflammation in Fluorescein Angiography"
+description: "Thesis grading retinal inflammation from the whole fluorescein angiography sequence instead of its last frame, improving grading accuracy."
 author: "Tymo van Rijn"
 level: "Bachelor"
 university: "Hogeschool Rotterdam"

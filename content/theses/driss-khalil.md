@@ -1,5 +1,6 @@
 ---
 title: "Computer-Aided Screening for Eye Diseases from 2-D Retinography"
+description: "Thesis on interpretable eye-disease screening from retinal photographs, with one model segmenting the fundus structures disease affects most."
 author: "Driss Khalil"
 level: "Master"
 university: "UniDistance, Brig (Master in AI, jointly with Idiap)"

@@ -1,5 +1,6 @@
 ---
 title: "Generalizable Automatic Classification of Sleep Stages"
+description: "Thesis on automatic sleep-stage classification from polysomnography, focused on models that hold up across different clinics."
 author: "Samuel Michel"
 level: "Master"
 university: "UniDistance, Brig (Master in AI, jointly with Idiap)"

@@ -38,7 +38,7 @@ disableKinds = ["rss"]
   # The home page's <title> suffix, and the fallback meta description. Lead with
   # what people search for: these are what a search result shows.
   tagline = "Medical AI, Idiap Research Institute"
-  description = "André Anjos leads the Medical AI Group at the Idiap Research Institute, Switzerland: machine learning and computer vision for clinical decision making, built reproducibly with hospital partners. Open to research collaborations."
+  description = "André Anjos leads the Medical AI Group at Idiap, Switzerland: reproducible machine learning and computer vision for clinical decisions."
   author = "André Anjos"
   orcid = "0000-0001-7248-4014"
   email = "andre.anjos@idiap.ch"

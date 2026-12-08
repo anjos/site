@@ -1,5 +1,6 @@
 ---
 title: "Fundamentals of Statistical Pattern Recognition"
+description: "EE-612 at EPFL: machine learning and pattern recognition from the basics to deep learning, for Ph.D. students, given every two years 2013-2023."
 date: 2023-04-13
 years: "2013–2023"
 hidedate: true

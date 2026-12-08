@@ -1,5 +1,6 @@
 ---
 title: "Automatic Grading of Vasculitis Inflammation in Fluorescein Angiography Images"
+description: "Thesis building an automatic pipeline that detects and grades retinal vasculitis leakage in angiography, tested on 543 Jules-Gonin patients."
 author: "Victor Amiot"
 level: "Master"
 university: "EPFL, School of Life Sciences"

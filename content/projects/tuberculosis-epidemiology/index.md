@@ -1,5 +1,6 @@
 ---
 title: "Epidemiology — Anticipating Risk"
+description: "Machine learning on clinical records, chest X-rays and contact networks to flag patients at risk, from diabetic foot to drug-resistant tuberculosis."
 weight: 35
 cover: "images/covers/diabetic-foot-thermogram.jpg"
 cover_alt: "Infrared thermogram of the soles of both feet, colour-coded by skin temperature"

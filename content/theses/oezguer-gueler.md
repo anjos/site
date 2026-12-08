@@ -1,5 +1,6 @@
 ---
 title: "Explaining CNN-Based Active Tuberculosis Detection through Saliency Mapping"
+description: "Thesis measuring which saliency maps faithfully explain deep tuberculosis detection on chest X-rays, and improving detection with annotated data."
 author: "Özgür Güler"
 level: "Master"
 university: "University of Zürich"

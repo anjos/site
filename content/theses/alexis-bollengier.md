@@ -1,5 +1,6 @@
 ---
 title: "Sleep Spindle Detection from Electroencephalography via Sleep Foundation Models"
+description: "Master's thesis on detecting sleep spindles in EEG with a pretrained sleep foundation model plus a dedicated frequency view for precise boundaries."
 author: "Alexis Bollengier"
 level: "Master"
 university: "VUB, Brussels Faculty of Engineering (BRUFACE)"

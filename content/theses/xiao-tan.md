@@ -1,5 +1,6 @@
 ---
 title: "Semantic Segmentation of Weakly Labeled Retinal Images"
+description: "Thesis on semi-supervised retinal vessel segmentation that leans on unlabelled images, so good results need far fewer annotations."
 author: "Xiao Tan"
 level: "Master"
 university: "University of Zürich, Department of Informatics"
